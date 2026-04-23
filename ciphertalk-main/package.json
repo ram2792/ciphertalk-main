@@ -1,0 +1,10 @@
+{
+  "name": "ciphertalk",
+  "version": "1.0.0",
+  "scripts": {
+    "dev:server": "cd server && npx nodemon server.js",
+    "dev:client": "cd client && npm start",
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "build": "cd client && npm run build"
+  }
+}
